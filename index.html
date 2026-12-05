@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PricePeek — Know the moment a competitor changes their pricing</title>
+<meta name="description" content="PricePeek watches your competitors' pricing pages and emails you a plain-English summary the moment a price, plan or limit changes.">
+<style>
+  :root { --ink:#14213d; --muted:#5b6478; --accent:#0e7a5f; --accent-dark:#0a5c48; --bg:#ffffff; --soft:#f2f7f5; --line:#e3eae7; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 20px; }
+  header { padding:22px 0; display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-weight:800; font-size:22px; letter-spacing:-0.5px; }
+  .logo span { color:var(--accent); }
+  .badge { font-size:12px; background:var(--soft); border:1px solid var(--line); color:var(--muted); padding:4px 10px; border-radius:999px; }
+  .hero { padding:56px 0 40px; text-align:center; }
+  .hero h1 { font-size:42px; line-height:1.15; letter-spacing:-1px; margin-bottom:16px; }
+  .hero h1 em { color:var(--accent); font-style:normal; }
+  .hero p { font-size:19px; color:var(--muted); max-width:620px; margin:0 auto 28px; }
+  .cta-box { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:26px; max-width:560px; margin:0 auto; }
+  .cta-box p { font-size:15px; color:var(--ink); margin-bottom:14px; }
+  form { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; }
+  input[type="email"] { flex:1 1 260px; padding:13px 14px; border:1px solid var(--line); border-radius:10px; font-size:16px; }
+  button { background:var(--accent); color:#fff; border:none; padding:13px 22px; border-radius:10px; font-size:16px; font-weight:600; cursor:pointer; }
+  button:hover { background:var(--accent-dark); }
+  .fine { font-size:13px; color:var(--muted); margin-top:12px; }
+  section { padding:44px 0; }
+  h2 { font-size:27px; letter-spacing:-0.5px; margin-bottom:20px; text-align:center; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+  .step { border:1px solid var(--line); border-radius:12px; padding:20px; }
+  .step .n { font-size:13px; font-weight:700; color:var(--accent); text-transform:uppercase; letter-spacing:1px; margin-bottom:8px; }
+  .step h3 { font-size:17px; margin-bottom:6px; }
+  .step p { font-size:15px; color:var(--muted); }
+  .example { background:#0f1c2e; color:#dbe7f3; border-radius:14px; padding:26px; max-width:680px; margin:0 auto; }
+  .example .tag { font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#7fd1ae; margin-bottom:10px; }
+  .example h3 { font-size:18px; margin-bottom:10px; color:#fff; }
+  .example p { font-size:15px; color:#b9c9da; }
+  .example p + p { margin-top:8px; }
+  .price { text-align:center; }
+  .price .amount { font-size:40px; font-weight:800; letter-spacing:-1px; }
+  .price p { color:var(--muted); font-size:16px; }
+  footer { border-top:1px solid var(--line); padding:26px 0 40px; text-align:center; color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Price<span>Peek</span></div>
+    <div class="badge">Early access — waitlist open</div>
+  </header>
+
+  <div class="hero">
+    <h1>Your competitor changed their pricing <em>three weeks ago</em>. You found out today.</h1>
+    <p>PricePeek watches your competitors' pricing pages around the clock and emails you a plain-English summary the moment a price, plan or limit changes — what changed, and what it likely means for you.</p>
+    <div class="cta-box">
+      <p><strong>Join the waitlist</strong> — be first in when we launch, and get one free competitor tracked during the pilot.</p>
+      <form action="https://formsubmit.co/kareememaad22@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New PricePeek waitlist signup">
+        <input type="hidden" name="_captcha" value="true">
+        <input type="hidden" name="_next" value="https://kareemabdelaziz92.github.io/pricepeek/thanks.html">
+        <input type="email" name="email" placeholder="you@yourcompany.com" required>
+        <button type="submit">Join the waitlist</button>
+      </form>
+      <div class="fine">No spam, no card. One email when we launch.</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="n">Step 1</div>
+        <h3>Add competitor pages</h3>
+        <p>Paste the pricing-page URLs of the competitors you care about. That's the whole setup.</p>
+      </div>
+      <div class="step">
+        <div class="n">Step 2</div>
+        <h3>We watch, daily</h3>
+        <p>PricePeek snapshots each page and compares it against the last version — prices, plan names, limits, features, free tiers.</p>
+      </div>
+      <div class="step">
+        <div class="n">Step 3</div>
+        <h3>You get the summary</h3>
+        <p>When something changes, you get one email: what changed, before vs after, and a short read on what it likely signals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What an alert looks like</h2>
+    <div class="example">
+      <div class="tag">PricePeek alert — example</div>
+      <h3>Competitor X raised Pro from $29 to $39/mo</h3>
+      <p><strong>What changed:</strong> Pro plan $29 → $39/mo. Annual price unchanged, so the monthly/annual gap widened. The free plan lost team seats (3 → 1).</p>
+      <p><strong>Likely signal:</strong> they're pushing users to annual billing and squeezing the free tier — a monetization move, not a growth one. If you compete on monthly price, your Pro at $29 just became the cheaper option.</p>
+    </div>
+  </section>
+
+  <section class="price">
+    <h2>Simple pricing</h2>
+    <div class="amount">$39<span style="font-size:18px;color:var(--muted)">/month</span></div>
+    <p>Track up to 5 competitors. Cancel anytime. Waitlist members lock in pilot pricing.</p>
+  </section>
+
+  <footer>
+    PricePeek — built by a founder who kept finding out about competitor price changes from his own customers.
+  </footer>
+</div>
+</body>
+</html>
